@@ -1,0 +1,23 @@
+# Project TODO
+
+- [x] Define persistent exam, student, uploaded-file, evaluation, and feedback data models in the database schema.
+- [x] Create typed server procedures for simulated session-aware exam workflow creation, retrieval, updates, uploads, evaluation, and results review.
+- [x] Build server-side S3 upload handling for question papers and student answer-sheet files, storing only file metadata and object references in the database.
+- [x] Add server-side structured LLM evaluation plumbing with a strict response schema and safe deterministic fallback results.
+- [x] Replace the starter page with a responsive mathematical-blueprint visual system: fine white grid, geometric formula marks, black sans-serif headlines, monospaced technical labels, cyan and pink wireframes.
+- [x] Build a simulated teacher sign-in page and locally persisted prototype session with protected application routes and sign-out.
+- [x] Implement a responsive persistent dashboard with live workflow metrics, current-state activity, and start/resume evaluation links.
+- [x] Implement question-paper setup with client-side PDF/image selection, persistent upload, subject entry, and exact Easy, Medium, and Strict settings.
+- [x] Implement answer-sheet intake with add/remove student queue controls, prototype camera/file capture controls, persistent answer-sheet uploads, and readiness-gated evaluation.
+- [x] Implement staged per-student and batch evaluation progress with OCR, answer analysis, and scoring stages.
+- [x] Implement deterministic strictness-aware mock scores and teacher-reviewable feedback when no extracted content or AI response is available.
+- [x] Implement a responsive results-review workspace with batch metrics, expandable feedback, prototype download/share notices, and a start-new-evaluation action.
+- [x] Add focused Vitest coverage for workflow calculations, strictness scoring, readiness gating, and structured evaluation fallback behavior.
+- [x] Update README.md and feature-spec.md to document recovered scope, implemented features, setup, prototype limitations, storage behavior, LLM behavior, and incremental completion status.
+- [x] Verify TypeScript, test suite, responsive rendering, and the full user workflow before saving the first project checkpoint.
+- [ ] Push all user-authored incremental feature commits with Git author email itsmebk2007@gmail.com, ensuring no credential is committed.
+- [x] Correct per-student feedback scoping in the results-review workspace.
+- [x] Add explicit unit coverage for deterministic and error fallback modes in structured evaluation.
+- [x] Add a transparent one-click sample session for safe prototype interface review.
+- [x] Fix first-use workspace bootstrapping so protected workflow routes load after simulated sign-in.
+- [x] Replace the native reset confirmation with an accessible in-interface confirmation state.
