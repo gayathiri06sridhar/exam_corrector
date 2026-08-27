@@ -15,8 +15,8 @@
 - [x] Add focused Vitest coverage for workflow calculations, strictness scoring, readiness gating, and structured evaluation fallback behavior.
 - [x] Update README.md and feature-spec.md to document recovered scope, implemented features, setup, prototype limitations, storage behavior, LLM behavior, and incremental completion status.
 - [x] Verify TypeScript, test suite, responsive rendering, and the full user workflow before saving the first project checkpoint.
-- [ ] Push all user-authored incremental feature commits with Git author email itsmebk2007@gmail.com, ensuring no credential is committed.
-- [ ] Create and push a dedicated feature branch containing the completed Exam Corrector prototype.
+- [x] Push all user-authored incremental feature commits with Git author email itsmebk2007@gmail.com, ensuring no credential is committed.
+- [x] Create and push a dedicated feature branch containing the completed Exam Corrector prototype.
 - [x] Correct per-student feedback scoping in the results-review workspace.
 - [x] Add explicit unit coverage for deterministic and error fallback modes in structured evaluation.
 - [x] Add a transparent one-click sample session for safe prototype interface review.
